@@ -177,6 +177,7 @@ Through this project, I explored:
 - Phase margin and stability analysis.
 - Power and transient characterization.
 
+## Kindly go through the uploaded document in the repository page
 ## 👨‍💻 Author
 
 **Yuvaraj Dhayal D**
