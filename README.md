@@ -1,7 +1,7 @@
 
 
 # Design and Simulation of a Five-Transistor Operational Transconductance Amplifier (5T OTA)
-
+### Kindly go through the uploaded document in the repository page
 <p align="center">
   <b>Analog Integrated Circuit Design | CMOS Analog Design</b>
 </p>
@@ -177,7 +177,7 @@ Through this project, I explored:
 - Phase margin and stability analysis.
 - Power and transient characterization.
 
-## Kindly go through the uploaded document in the repository page
+
 ## 👨‍💻 Author
 
 **Yuvaraj Dhayal D**
